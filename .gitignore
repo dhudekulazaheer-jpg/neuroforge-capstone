@@ -1,0 +1,4 @@
+.env
+__pycache__/
+training_metrics.jsonl
+train_job.py
